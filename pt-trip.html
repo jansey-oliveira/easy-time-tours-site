@@ -22,7 +22,7 @@ h1{font-size:34px!important}
 h2{font-size:28px!important}
 .wrap[style*="padding-top:96px"],section.wrap[style*="padding-top:96px"]{padding-top:56px!important}
 section[style*="padding-top:96px"],section[style*="padding-bottom:96px"]{padding-top:56px!important;padding-bottom:56px!important}
-div[style*="grid-template-columns:repeat(4,minmax(0,1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:180px 120px 120px!important}
+.gallery{grid-template-columns:1fr!important;height:auto!important}.gallery>div{height:240px}
 div[style*="padding:56px"]{padding:28px!important}
 form button{width:100%;justify-content:center}
 }
@@ -56,12 +56,9 @@ form button{width:100%;justify-content:center}
 </div>
 
 <!-- Gallery -->
-<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:220px 220px;gap:12px;margin-top:28px;border-radius:18px;overflow:hidden">
-<div style="grid-column:span 2;grid-row:span 2;position:relative"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Main trip photo</div></div>
-<div style="position:relative"><div data-picture-slot style="position:absolute;inset:0;background:#E7EEF7;color:#5B6474;font-size:13px;padding:16px">Photo 2</div></div>
-<div style="position:relative"><div data-picture-slot style="position:absolute;inset:0;background:#E7EEF7;color:#5B6474;font-size:13px;padding:16px">Photo 3</div></div>
-<div style="position:relative"><div data-picture-slot style="position:absolute;inset:0;background:#E7EEF7;color:#5B6474;font-size:13px;padding:16px">Photo 4</div></div>
-<div style="position:relative"><div data-picture-slot style="position:absolute;inset:0;background:#E7EEF7;color:#5B6474;font-size:13px;padding:16px">Photo 5</div></div>
+<div style="display:grid;grid-template-columns:2fr 1fr;height:452px;gap:12px;margin-top:28px;border-radius:18px;overflow:hidden" class="gallery">
+<div style="position:relative"><img loading="lazy" src="assets/img/photos/machu-picchu.jpg" alt="Machu Picchu, Peru" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>
+<div style="position:relative"><img loading="lazy" src="assets/img/photos/machu-picchu-lhama.jpg" alt="Llama at Machu Picchu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>
 </div>
 
 <!-- Body + booking -->

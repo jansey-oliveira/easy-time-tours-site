@@ -22,7 +22,7 @@ h1{font-size:34px!important}
 h2{font-size:28px!important}
 .wrap[style*="padding-top:96px"],section.wrap[style*="padding-top:96px"]{padding-top:56px!important}
 section[style*="padding-top:96px"],section[style*="padding-bottom:96px"]{padding-top:56px!important;padding-bottom:56px!important}
-div[style*="grid-template-columns:repeat(4,minmax(0,1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:180px 120px 120px!important}
+.gallery{grid-template-columns:1fr!important;height:auto!important}.gallery>div{height:240px}
 div[style*="padding:56px"]{padding:28px!important}
 form button{width:100%;justify-content:center}
 }
@@ -59,7 +59,7 @@ form button{width:100%;justify-content:center}
 
 <!-- Hero -->
 <section style="position:relative;min-height:640px;display:flex;align-items:flex-end;background:#0B2E66;overflow:hidden">
-<div data-picture-slot style="position:absolute;inset:0;background:#1B3F7A;color:#9FB6D9;font-size:14px;display:flex;align-items:flex-start;justify-content:flex-end;padding:24px;box-sizing:border-box">Hero photo — cinematic Latin America (e.g. Machu Picchu, Rio, Patagonia)</div>
+<img loading="lazy" src="assets/img/photos/patagonia-chile.jpg" alt="Torres del Paine, Chilean Patagonia" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block">
 <div style="position:absolute;inset:0;background:rgba(1,20,56,0.45);pointer-events:none"></div>
 <div class="wrap" style="position:relative;width:100%;padding-top:120px;padding-bottom:72px;display:flex;flex-direction:column;gap:28px">
 <div style="display:flex;align-items:center;gap:12px;color:#FEB900;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase">
@@ -102,10 +102,10 @@ Conectando o mundo à América Latina
 <a href="#" style="font-weight:700;font-size:15px">Ver todos os destinos →</a>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
-<a href="brazil.html" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Brazil photo</div><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Brasil</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Rio · Iguaçu · Amazônia · Pantanal</div></div></a>
-<a href="#" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Peru photo</div><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Peru</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Cusco · Machu Picchu · Vale Sagrado</div></div></a>
-<a href="#" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Argentina photo</div><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Argentina</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Buenos Aires · Mendoza · Patagônia</div></div></a>
-<a href="#" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Chile photo</div><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Chile</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Santiago · Atacama · Patagônia</div></div></a>
+<a href="brazil.html" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><img loading="lazy" src="assets/img/photos/rio-cristo.jpg" alt="Christ the Redeemer, Rio de Janeiro" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block"><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Brasil</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Rio · Iguaçu · Amazônia · Pantanal</div></div></a>
+<a href="#" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><img loading="lazy" src="assets/img/photos/machu-picchu-lhama.jpg" alt="Llama at Machu Picchu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Peru</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Cusco · Machu Picchu · Vale Sagrado</div></div></a>
+<a href="#" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><img loading="lazy" src="assets/img/photos/buenos-aires.jpg" alt="Obelisco, Buenos Aires" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Argentina</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Buenos Aires · Mendoza · Patagônia</div></div></a>
+<a href="#" style="position:relative;display:block;height:380px;border-radius:16px;overflow:hidden;background:#DCE6F2"><img loading="lazy" src="assets/img/photos/torres-del-paine-guanacos.jpg" alt="Guanacos in Torres del Paine, Chile" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"><div style="position:absolute;left:0;right:0;bottom:0;padding:22px;background:rgba(1,33,89,0.82);color:#fff;pointer-events:none"><div style="font-size:24px;font-weight:800">Chile</div><div style="font-size:14px;color:#D6E2F3;margin-top:4px">Santiago · Atacama · Patagônia</div></div></a>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px">
 <a href="#" style="border:1.5px solid #D2DCEA;color:#012159;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px">Colômbia</a>
@@ -128,7 +128,7 @@ Conectando o mundo à América Latina
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px">
 <article style="border:1px solid #E6EBF2;border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(1,33,89,0.06)">
-<div style="position:relative;height:240px"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Trip photo</div><span style="position:absolute;top:16px;left:16px;background:#FEB900;color:#012159;font-size:12px;font-weight:800;padding:6px 12px;border-radius:6px;pointer-events:none">Mais vendido</span></div>
+<div style="position:relative;height:240px"><img loading="lazy" src="assets/img/photos/iguazu.jpg" alt="Iguazu Falls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"><span style="position:absolute;top:16px;left:16px;background:#FEB900;color:#012159;font-size:12px;font-weight:800;padding:6px 12px;border-radius:6px;pointer-events:none">Mais vendido</span></div>
 <div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:700;color:#0068C9;text-transform:uppercase;letter-spacing:1px">Brasil</div>
 <h3 style="font-size:21px;line-height:1.3;font-weight:700">Rio de Janeiro e Cataratas do Iguaçu</h3>
@@ -137,7 +137,7 @@ Conectando o mundo à América Latina
 </div>
 </article>
 <article style="border:1px solid #E6EBF2;border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(1,33,89,0.06)">
-<div style="position:relative;height:240px"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Trip photo</div></div>
+<div style="position:relative;height:240px"><img loading="lazy" src="assets/img/photos/machu-picchu.jpg" alt="Machu Picchu, Peru" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>
 <div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:700;color:#0068C9;text-transform:uppercase;letter-spacing:1px">Peru</div>
 <h3 style="font-size:21px;line-height:1.3;font-weight:700">Cusco, Vale Sagrado e Machu Picchu</h3>
@@ -146,7 +146,7 @@ Conectando o mundo à América Latina
 </div>
 </article>
 <article style="border:1px solid #E6EBF2;border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(1,33,89,0.06)">
-<div style="position:relative;height:240px"><div data-picture-slot style="position:absolute;inset:0;background:#DCE6F2;color:#5B6474;font-size:13px;padding:16px">Trip photo</div></div>
+<div style="position:relative;height:240px"><img loading="lazy" src="assets/img/photos/buenos-aires.jpg" alt="Obelisco, Buenos Aires" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>
 <div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:700;color:#0068C9;text-transform:uppercase;letter-spacing:1px">Argentina</div>
 <h3 style="font-size:21px;line-height:1.3;font-weight:700">Buenos Aires, Mendoza e Bariloche</h3>
@@ -160,7 +160,7 @@ Conectando o mundo à América Latina
 <!-- Why ETT -->
 <section style="background:#012159;color:#fff">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:96px;padding-bottom:96px">
-<div style="flex:1 1 440px;position:relative;height:460px;border-radius:18px;overflow:hidden"><div data-picture-slot style="position:absolute;inset:0;background:#1B3F7A;color:#9FB6D9;font-size:13px;padding:16px">Real travelers with a local guide</div></div>
+<div style="flex:1 1 440px;position:relative;height:460px;border-radius:18px;overflow:hidden"><img loading="lazy" src="assets/img/photos/torres-del-paine-trilha.jpg" alt="Trail in Torres del Paine, Chile" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>
 <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:22px">
 <div style="color:#FEB900;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase">Por que a Easy Time Tours</div>
 <h2 style="font-size:40px;line-height:1.15;font-weight:800">A maioria vende destinos. Nós criamos conexões.</h2>
